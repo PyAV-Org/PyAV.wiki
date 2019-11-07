@@ -1,3 +1,5 @@
+- Convert properties to decorator syntax. This will also allow doctest to run on them.
+
 - Lazy caching tuple properties:
     - `Codec.frame_rates`
     - `Codec.audio_rates`
