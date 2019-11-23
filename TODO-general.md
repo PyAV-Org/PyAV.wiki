@@ -21,6 +21,9 @@
     - TWINE_USERNAME and TWINE_PASSWORD secrets/envvars
 
 - build caching?
+
+    - ides 0: https://github.com/actions/cache
+
     - idea 1: rsync to my server
 
     - idea 2: zip to my server via SSH
