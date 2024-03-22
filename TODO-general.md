@@ -14,15 +14,9 @@
 
 - Planes increase the buffer refcounts instead of holding onto frame reference (via `av_frame_get_plane_buffer`).
 
-- Auto sdist and upload after a successful test when there is a tag
-    - TWINE_USERNAME and TWINE_PASSWORD secrets/envvars
-
 - build caching?
-
     - ides 0: https://github.com/actions/cache
-
     - idea 1: rsync to my server
-
     - idea 2: zip to my server via SSH
         - How to stuff a SSH key into a secret: https://www.webfactory.de/blog/use-ssh-key-for-private-repositories-in-github-actions
         - secrets: https://help.github.com/en/articles/virtual-environments-for-github-actions#creating-and-using-secrets-encrypted-variables
